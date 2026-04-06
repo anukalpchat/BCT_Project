@@ -1,0 +1,17 @@
+export const CONTRACT_ADDRESSES = {
+  lendingPool: "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+  borrowingPool: "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+  liquidationManager: "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+  priceOracle: "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  interestRateModel: "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+}
+
+export const TOKEN_ADDRESSES = {
+  mockUSDC: "0x8A791620dd6260079BF849Dc5567aDC3F2FdC318",
+  mockDAI: "0x610178dA211FEF7D417bC0e6FeD39F05609AD788",
+}
+
+export const SUPPORTED_ASSETS = [
+  { symbol: "MockUSDC", address: TOKEN_ADDRESSES.mockUSDC },
+  { symbol: "MockDAI", address: TOKEN_ADDRESSES.mockDAI },
+]
